@@ -3,7 +3,7 @@ title: Anel Sharon Istaña Ventura
 description: 'Sitio web actualizado con Jekyll y GitHub 
 permalink: ':title:output_ext'
 baseurl: "/adam-blog-AnelSharonIstanaVentura"
-url: "https://github.io"
+url: "https://anel2026.github.io"
 logo: "/assets/img/branding/MVM-logo-full.svg"
 logo-icon: "/assets/img/branding/MVM-symbol.svg"
 logo-icon-SEO: "/assets/img/branding/MVM-symbol-black.png" # must be a non SVG file
