@@ -1,6 +1,6 @@
 # Site settings
 title: Anel Sharon Istaña Ventura
-description: 'Sitio web actualizado con Jekyll y GitHub 
+description: "Sitio web actualizado con Jekyll y GitHub" 
 permalink: ':title:output_ext'
 baseurl: "/adam-blog-AnelSharonIstanaVentura"
 url: "https://anel2026.github.io"
